@@ -86,7 +86,8 @@ async function connectDatabase() {
     port: parseInt(process.env.DB_PORT) || 3306,
     user: process.env.DB_USER || 'root',
     password: process.env.DB_PASSWORD || '',
-    charset: 'utf8mb4'
+    charset: 'utf8mb4',
+     ssl: process.env.DB_HOST ? {} : undefined
   });
   await conn.query(
     `CREATE DATABASE IF NOT EXISTS \`${DB_NAME}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`
