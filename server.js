@@ -94,17 +94,17 @@ async function connectDatabase() {
   await conn.end();
   console.log(`   ✅ قاعدة البيانات "${DB_NAME}" جاهزة`);
 
-  pool = mysql.createPool({
-    host: process.env.DB_HOST || 'localhost',
-    port: parseInt(process.env.DB_PORT) || 3306,
-    user: process.env.DB_USER || 'root',
-    password: process.env.DB_PASSWORD || '',
-    database: DB_NAME,
-    waitForConnections: true,
-    connectionLimit: 10,
-    charset: 'utf8mb4_unicode_ci',
-    dateStrings: true
-  });
+pool = mysql.createPool({
+  host: process.env.DB_HOST || 'localhost',
+  port: parseInt(process.env.DB_PORT || '3306', 10),
+  user: process.env.DB_USER || 'root',
+  password: process.env.DB_PASSWORD || '',
+  database: process.env.DB_NAME || DB_NAME,
+  waitForConnections: true,
+  connectionLimit: 10,
+  charset: 'utf8mb4',
+  dateStrings: true
+});;
 
   await pool.query(`
     CREATE TABLE IF NOT EXISTS categories (
