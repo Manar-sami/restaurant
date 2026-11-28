@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101010" />
+  <title>شامي — مساعد الطلبات الصوتي | مطعم الشام</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/voice.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<main>
+
+  <section class="voice-hero">
+    <div class="hero-content">
+      <span class="hero-label">
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        تجربة طلب مختلفة
+      </span>
+
+      <h1>
+        طلبك صار أسهل مع
+        <span>شامي</span>
+      </h1>
+
+      <p>
+        احكي لشامي شو نفسك تاكل، وهو بفهم عليك وبساعدك تختار وجبتك
+        ويجهز طلبك بكل سهولة.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#order" class="cta-btn">
+          <i class="fa-solid fa-microphone"></i>
+          ابدأ طلبك الآن
+        </a>
+
+        <a href="#how-it-works" class="secondary-btn">
+          كيف بشتغل؟
+        </a>
+      </div>
+
+      <div class="hero-features">
+        <span><i class="fa-solid fa-check"></i> طلب بالصوت</span>
+        <span><i class="fa-solid fa-check"></i> فهم اللغة العربية</span>
+        <span><i class="fa-solid fa-check"></i> طلب بسهولة</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="assistant-glow"></div>
+
+      <div class="assistant-circle">
+        <div class="assistant-icon">
+          <i class="fa-solid fa-robot"></i>
+        </div>
+      </div>
+
+      <div class="floating-card floating-card-top">
+        <i class="fa-solid fa-microphone"></i>
+        <span>احكي طلبك</span>
+      </div>
+
+      <div class="floating-card floating-card-bottom">
+        <i class="fa-solid fa-utensils"></i>
+        <span>وشامي بيساعدك</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section" id="how-it-works">
+    <div class="section-heading">
+      <span>بكل بساطة</span>
+      <h2>كيف تطلب مع شامي؟</h2>
+      <p>ثلاث خطوات بسيطة وطلبك بصير جاهز</p>
+    </div>
+
+    <div class="steps-grid">
+      <article class="step-card">
+        <div class="step-icon">
+          <i class="fa-solid fa-microphone"></i>
+        </div>
+        <span class="step-number">01</span>
+        <h3>احكي طلبك</h3>
+        <p>اضغط على المايك واحكي لشامي شو بتحب تطلب.</p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-icon">
+          <i class="fa-solid fa-comments"></i>
+        </div>
+        <span class="step-number">02</span>
+        <h3>راجع طلبك</h3>
+        <p>شوف الأصناف والكميات والأسعار في سلتك.</p>
+      </article>
+
+      <article class="step-card">
+        <div class="step-icon">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <span class="step-number">03</span>
+        <h3>أكد طلبك</h3>
+        <p>أكد طلبك وأدخل معلومات التوصيل لإتمام العملية.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="assistant-section" id="order">
+
+    <div class="assistant-section-heading">
+      <span class="section-label">مساعدك الشخصي</span>
+      <h2>شو نفسك تاكل اليوم؟</h2>
+      <p>احكي مع شامي أو اكتب طلبك، وهو رح يساعدك.</p>
+    </div>
+
+    <div class="assistant-layout">
+
+      <section class="order-section">
+
+        <div class="chat-header">
+          <div class="assistant-profile">
+            <div class="ai-avatar">
+              <i class="fa-solid fa-robot"></i>
+              <span class="online-dot"></span>
+            </div>
+
+            <div>
+              <h3>شامي</h3>
+              <span id="statusText" class="status idle">جاهز للاستماع</span>
+            </div>
+          </div>
+
+          <div class="chat-header-tag">
+            <i class="fa-solid fa-sparkles"></i>
+            مساعدك الذكي
+          </div>
+        </div>
+
+        <div class="chat-intro">
+          <span class="intro-icon">
+            <i class="fa-solid fa-hand-sparkles"></i>
+          </span>
+          <div>
+            <h4>أهلاً وسهلاً فيك بمطعم الشام!</h4>
+            <p>أنا شامي، احكيلي شو بتحب تطلب اليوم؟</p>
+          </div>
+        </div>
+
+        <div id="chatBox" class="chat-box">
+          <div class="msg bot">
+            <span>أهلاً وسهلاً فيك بمطعم الشام 🌟<br>احكيلي شو بتحب تطلب؟</span>
+          </div>
+        </div>
+
+        <div class="voice-control-area">
+          <p class="voice-hint">اضغط على المايك وابدأ احكي</p>
+
+          <div class="controls">
+            <button id="micBtn" class="mic-btn" title="ابدأ التسجيل" aria-label="ابدأ التسجيل">
+              <svg viewBox="0 0 24 24" width="30" height="30">
+                <path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/>
+              </svg>
+            </button>
+
+            <button id="stopBtn" class="stop-btn hidden" title="إلغاء التسجيل" aria-label="إلغاء التسجيل">
+              <i class="fa-solid fa-stop"></i>
+            </button>
+          </div>
+
+          <span class="voice-caption">تقدر كمان تكتب طلبك من الأسفل</span>
+        </div>
+
+        <div class="text-input-row">
+          <input
+            id="textInput"
+            type="text"
+            placeholder="اكتب طلبك هون..."
+            autocomplete="off"
+          />
+          <button id="sendBtn" aria-label="إرسال الطلب">
+            <i class="fa-solid fa-paper-plane"></i>
+            إرسال
+          </button>
+        </div>
+
+        <div class="quick-order-area">
+          <h4>جرّب تحكي لشامي:</h4>
+
+          <div class="quick-actions">
+            <button class="quick" data-quick="بدي أطلب وجبة لذيذة">
+              <i class="fa-solid fa-utensils"></i>
+              اقترحلي وجبة
+            </button>
+
+            <button class="quick" data-quick="شو عندكم من وجبات؟">
+              <i class="fa-solid fa-book-open"></i>
+              ورجيني القائمة
+            </button>
+
+            <button class="quick" data-quick="تم، سلم الأوردر">
+              <i class="fa-solid fa-check"></i>
+              تم، سلم الأوردر
+            </button>
+
+            <button class="quick" data-quick="ألغي الطلب كله">
+              <i class="fa-solid fa-xmark"></i>
+              ألغي الطلب
+            </button>
+
+            <button class="quick" data-quick="شو طلبي؟ اقرأه لي">
+              <i class="fa-solid fa-receipt"></i>
+              شو طلبي؟
+            </button>
+          </div>
+        </div>
+
+      </section>
+
+      <aside class="cart">
+
+        <div class="cart-heading">
+          <div>
+            <span class="section-label">طلبك</span>
+            <h3>
+              <i class="fa-solid fa-basket-shopping"></i>
+              سلة الطلبات
+            </h3>
+          </div>
+
+          <span class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </span>
+        </div>
+
+        <div class="cart-note">
+          <i class="fa-solid fa-circle-info"></i>
+          <span>كل الأصناف اللي بتختارها رح تظهر هون.</span>
+        </div>
+
+        <ul id="cartList" class="cart-list">
+          <li class="empty">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <span>لسه ما أضفت أي وجبة</span>
+            <small>احكي لشامي شو بتحب تطلب</small>
+          </li>
+        </ul>
+
+        <div class="cart-total">
+          <span>المجموع</span>
+          <strong id="cartTotal">0 شيكل</strong>
+        </div>
+
+        <button id="finalizeBtn" class="finalize-btn">
+          <i class="fa-solid fa-check-circle"></i>
+          تأكيد وتسليم الطلب
+        </button>
+
+        <p class="cart-footer-note">
+          <i class="fa-solid fa-shield-halved"></i>
+          راجع طلبك قبل التأكيد
+        </p>
+
+      </aside>
+
+    </div>
+  </section>
+
+
+  
+  
+
+</main>
+
+<footer class="voice-footer">
+  <p>
+    © <span id="year"></span> مطعم الشام — جميع الحقوق محفوظة
+  </p>
+</footer>
+
+<div id="customerModal" class="modal hidden">
+  <div class="modal-card">
+
+    <div class="modal-heading">
+      <div class="modal-icon">
+        <i class="fa-solid fa-truck-fast"></i>
+      </div>
+      <h3>معلومات التوصيل</h3>
+      <p class="modal-subtitle">باقي خطوة واحدة حتى يصلك طلبك!</p>
+    </div>
+
+    <label>
+      الاسم (اختياري)
+      <input id="custName" type="text" placeholder="اسمك الكريم" />
+    </label>
+
+    <label>
+      رقم الهاتف *
+      <input id="custPhone" type="tel" placeholder="05XXXXXXXX" />
+    </label>
+
+    <label>
+      عنوان السكن *
+      <textarea id="custAddress" rows="2" placeholder="الحي، الشارع، رقم البناية..."></textarea>
+    </label>
+
+    <label>
+      ملاحظات (اختياري)
+      <textarea id="custNotes" rows="2" placeholder="أي تعليمات إضافية..."></textarea>
+    </label>
+
+    <div id="modalError" class="modal-error hidden"></div>
+
+    <div class="modal-actions">
+      <button id="modalCancel" class="ghost">إلغاء</button>
+      <button id="modalConfirm" class="primary">
+        <i class="fa-solid fa-check"></i>
+        تأكيد التسليم
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<div id="footer"></div>
+
+<script type="module" src="../js/voice.js"></script>
+
+</body>
+</html>
