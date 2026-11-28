@@ -103,8 +103,9 @@ pool = mysql.createPool({
   waitForConnections: true,
   connectionLimit: 10,
   charset: 'utf8mb4',
-  dateStrings: true
-});;
+  dateStrings: true,
+  ssl: process.env.DB_HOST ? {} : undefined
+});
 
   await pool.query(`
     CREATE TABLE IF NOT EXISTS categories (
